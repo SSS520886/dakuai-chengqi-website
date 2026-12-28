@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://SSS520886.github.io/dakuai-chengqi-website/sitemap.xml
