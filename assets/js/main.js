@@ -116,7 +116,7 @@ function renderChangelog(entries) {
 
   entries.forEach(function (entry) {
     var card = document.createElement('article');
-    card.className = 'changelog-entry reveal';
+    card.className = 'changelog-entry';
 
     var head = document.createElement('div');
     head.className = 'changelog-head';
