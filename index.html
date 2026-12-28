@@ -28,20 +28,22 @@
 <body>
   <header class="site-header">
     <nav class="nav container">
-      <a class="brand" href="index.html">
-        <span class="brand-mark" aria-hidden="true">块</span>
-        <span>搭块成器</span>
+      <a class="brand" href="index.html" aria-label="搭块成器首页">
+        <img class="brand-mark" src="https://aka.doubaocdn.com/s/7agi6cQWnu" alt="搭块成器积木图标" width="38" height="38">
+        <span class="brand-name">搭块成器</span>
+        <span class="site-tag new-site">新官网</span>
       </a>
       <ul class="nav-links">
         <li><a href="index.html">首页</a></li>
         <li><a href="features.html">功能介绍</a></li>
-        <li><a href="showcase.html">作品展示</a></li>
         <li><a href="download.html">下载</a></li>
         <li><a href="changelog.html">更新日志</a></li>
       </ul>
     </nav>
   </header>
+
   <main>
+    <div class="site-banner new-banner"><strong>新官网：</strong>本页面为 GitHub Pages 当前官网；旧临时站仅作历史存档，不再作为 APK 下载入口。</div>
     <section class="hero">
       <div class="container hero-grid">
         <div>
@@ -62,22 +64,105 @@
         </div>
       </div>
     </section>
-    <section class="section"><div class="container"><div class="section-title"><h2>核心亮点</h2><p>围绕手机端编程流程组织功能，先在积木画布中编写逻辑，再设计界面、预览运行，最后进入工程导出流程。</p></div><div class="grid grid-3">
-      <article class="card"><span class="tag">积木代码编辑器</span><h3>事件、控制、条件、取值、变量与动作</h3><p>当前规则基线包含 100 个积木，支持变量与列表、脚本文件夹、撤销重做、画布平移缩放和自动整理。</p></article>
-      <article class="card"><span class="tag">界面编辑器</span><h3>14 种界面元件与容器布局</h3><p>提供文本、按钮、图片、视频、输入框、开关、进度条、滑动条、水平布局、垂直布局、自由画布、卡片、滚动容器和列表。</p></article>
-      <article class="card"><span class="tag">预览与导出同源</span><h3>预览解释器与导出生成共用模型</h3><p>预览使用解释器执行积木；导出生成真实 Java、布局 XML 和运行时库，两条路径共用同一套模型、值语义与元件属性映射。</p></article>
-      <article class="card"><span class="tag">资源与项目管理</span><h3>图片、视频、音频与本地存储</h3><p>支持图片、视频、音频资源导入，项目脚本与界面按文件夹组织；广播、本地存储和后台生命周期处理由运行时提供。</p></article>
-      <article class="card"><span class="tag">稳定性基线</span><h3>自动化断言与静态检查</h3><p>开发流程配套自动化测试、静态检查、导出编译校验和异常可见的崩溃页面，便于定位积木、界面与运行时问题。</p></article>
-      <article class="card"><span class="tag">轻量安卓应用</span><h3>无原生 ABI 依赖</h3><p>APK 不含 <code>lib/</code> 原生库目录；当前闭源发布，暂不提供源码下载。</p></article>
-    </div></div></section>
-    <section class="section"><div class="container"><div class="section-title"><h2>当前优势与能力边界</h2><p>页面如实区分已经具备的能力和后续计划，不把规划功能写成当前已完成功能。</p></div><div class="grid grid-2">
-      <article class="card"><span class="tag">当前优势</span><h3>打通手机端编程流程</h3><p>在同一安卓应用内完成积木逻辑、界面元件摆放、变量资源管理、预览检查和导出准备，减少手机端开发流程中的工具切换。</p><p>预览与导出共用模型和值语义，有助于降低预览效果与导出结果之间的不一致风险。</p></article>
-      <article class="card warning"><span class="tag">能力边界</span><h3>打包能力与扩展接口持续完善</h3><p>当前版本聚焦积木编辑、界面设计和导出准备；本地打包成独立应用、扩展接口以及更多元件类型，会在后续版本中逐步完善。</p><p>作品展示区会在积木游戏工程包和成品归档完成后上线；当前没有已归档的公开作品卡片。</p></article>
-    </div></div></section>
-    <section class="section"><div class="container"><div class="section-title"><h2>反馈与交流</h2><p>网站由 GitHub Pages 静态托管，不使用自建后端保存留言；问题和建议通过公开仓库 Issues 收集。</p></div><div class="card feedback-panel"><a class="btn btn-primary" href="#" data-issues-link disabled>部署到 GitHub Pages 后显示 Issues 入口</a><p class="feedback-note" data-issues-note></p></div></div></section>
-    <section class="section"><div class="container"><div class="section-title"><h2>版本与日志</h2><p>最新版本为 V0.2.10，完整历史更新日志可在日志页面按版本查看修复项、新增内容和体验调整。</p></div><div class="actions"><a class="btn btn-primary" href="changelog.html">查看更新日志</a><a class="btn btn-secondary" href="download.html">下载与安装说明</a></div></div></section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-title">
+          <h2>核心亮点</h2>
+          <p>围绕手机端编程流程组织功能，先在积木画布中编写逻辑，再设计界面、预览运行，最后进入工程导出流程。</p>
+        </div>
+        <div class="grid grid-3">
+          <article class="card">
+            <span class="tag">积木代码编辑器</span>
+            <h3>事件、控制、条件、取值、变量与动作</h3>
+            <p>当前规则基线包含 100 个积木，支持变量与列表、脚本文件夹、撤销重做、画布平移缩放和自动整理。</p>
+          </article>
+          <article class="card">
+            <span class="tag">界面编辑器</span>
+            <h3>14 种界面元件与容器布局</h3>
+            <p>提供文本、按钮、图片、视频、输入框、开关、进度条、滑动条、水平布局、垂直布局、自由画布、卡片、滚动容器和列表。</p>
+          </article>
+          <article class="card">
+            <span class="tag">预览与导出同源</span>
+            <h3>预览解释器与导出生成共用模型</h3>
+            <p>预览使用解释器执行积木；导出生成真实 Java、布局 XML 和运行时库，两条路径共用同一套模型、值语义与元件属性映射。</p>
+          </article>
+          <article class="card">
+            <span class="tag">资源与项目管理</span>
+            <h3>图片、视频、音频与本地存储</h3>
+            <p>支持图片、视频、音频资源导入，项目脚本与界面按文件夹组织；广播、本地存储和后台生命周期处理由运行时提供。</p>
+          </article>
+          <article class="card">
+            <span class="tag">稳定性基线</span>
+            <h3>自动化断言与静态检查</h3>
+            <p>开发流程配套自动化测试、静态检查、导出编译校验和异常可见的崩溃页面，便于定位积木、界面与运行时问题。</p>
+          </article>
+          <article class="card">
+            <span class="tag">轻量安卓应用</span>
+            <h3>无原生 ABI 依赖</h3>
+            <p>APK 不含 <code>lib/</code> 原生库目录；当前闭源发布，暂不提供源码下载。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-title">
+          <h2>当前优势与能力边界</h2>
+          <p>页面如实区分已经具备的能力和后续计划，不把规划功能写成当前已完成功能。</p>
+        </div>
+        <div class="grid grid-2">
+          <article class="card">
+            <span class="tag">当前优势</span>
+            <h3>打通手机端编程流程</h3>
+            <p>在同一安卓应用内完成积木逻辑、界面元件摆放、变量资源管理、预览检查和导出准备，减少手机端开发流程中的工具切换。</p>
+            <p>预览与导出共用模型和值语义，有助于降低预览效果与导出结果之间的不一致风险。</p>
+          </article>
+          <article class="card warning">
+            <span class="tag">能力边界</span>
+            <h3>打包能力与扩展接口持续完善</h3>
+            <p>当前版本聚焦积木编辑、界面设计和导出准备；本地打包成独立应用、扩展接口以及更多元件类型，会在后续版本中逐步完善。</p>
+            <p>当前没有已归档的公开作品；官网不展示临时测试工程、截图或成品 APK。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-title">
+          <h2>反馈与交流</h2>
+          <p>网站由 GitHub Pages 静态托管，不使用自建后端保存留言；问题和建议通过公开仓库 Issues 收集。</p>
+        </div>
+        <div class="card feedback-panel">
+          <a class="btn btn-primary" href="#" data-issues-link disabled>部署到 GitHub Pages 后显示 Issues 入口</a>
+          <p class="feedback-note" data-issues-note></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-title">
+          <h2>版本与日志</h2>
+          <p>最新版本为 V0.2.10，完整历史更新日志可在日志页面按版本查看修复项、新增内容和体验调整。</p>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="changelog.html">查看更新日志</a>
+          <a class="btn btn-secondary" href="download.html">下载与安装说明</a>
+        </div>
+      </div>
+    </section>
   </main>
-  <footer class="site-footer"><div class="container footer-grid"><div>搭块成器 · 现阶段闭源发布，仅提供 APK；源码压缩包、在线仓库与二次下载渠道暂不开放。</div><div>反馈渠道为公开仓库 Issues；页面本身不保存表单留言。</div></div></footer>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>搭块成器 · 现阶段闭源发布，仅提供 APK；源码压缩包、在线仓库与二次下载渠道暂不开放。</div>
+      <div>反馈渠道为公开仓库 Issues；页面本身不保存表单留言。</div>
+    </div>
+  </footer>
+
   <script src="assets/js/main.js"></script>
 </body>
 </html>
